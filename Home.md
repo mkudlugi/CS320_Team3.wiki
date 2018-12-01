@@ -8,5 +8,9 @@ Manager: Nick Rose
 
 Members: Nischal Mehul Dave, Nicholas Georgian, Zhixiang Huo, Mukul Kudlugi, Chengzhe Li, Sahil Mishra, Katrina Muratov, Sidharth Reji Kumar, Nicholas Staples, Alexander Tang
 
-
+## Summary of Product
+File_MasterXP is built for developers at Hewlett-Packard Enterprise in order to access call-home files so that they can further assist customers that encounter certain problems. This product is aimed to make the lives of these support experts easier by providing an interface to browse these systems rather than manually retrieving them for each case. These files are also periodically updated with new data dumps. Developers will be able to:
+* browse a list of systems with basic information on each one
+* search for files that fit criteria inputted by the user
+* download raw files to see the nitty-gritty
 
