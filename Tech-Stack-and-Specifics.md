@@ -1,4 +1,4 @@
-# Our frameworks
+# Our Frameworks
 Frontend: React
 Backend Server: Flask
 Database: MongoDB
