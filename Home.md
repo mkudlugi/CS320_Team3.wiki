@@ -14,3 +14,15 @@ File_MasterXP is built for developers at Hewlett-Packard Enterprise in order to 
 * search for files that fit criteria inputted by the user
 * download raw files to see the nitty-gritty
 
+## Testing
+Our Test Plans/Results/Documentation can be found in our team's Google Drive folder.
+
+## Bug Tracking
+### Current Issues
+* Select All/Download Selected - In Development
+* Graceful data update using script to load in more data to Mongo. Needs to be checked that this data would be accessible to the live app through a reload of the page.
+* Showing more info through a hyperlink attached to serial number - In Development. Plan: Link to a viewable version of the file, since developers will know what they're looking at.
+
+### Resolved Issues
+* Pagination Issue on Frontend - Resolved
+* CORS Issue - Resolved
