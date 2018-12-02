@@ -1,0 +1,29 @@
+# Our frameworks
+Frontend: React
+Backend Server: Flask
+Database: MongoDB
+Hosting Service: AWS
+
+Each of these frameworks has a section below, and a brief deep dive into the specifics of our code.
+
+## React
+We are using React in order to leverage its power for our frontend development. React components allow for an organized file structure and advanced frontend functionality that is easily imported. React also has helpful functions for integration with the backend.
+
+## Flask
+We are using Flask to be our Python-powered server for our project. We switched from Django to Flask because of its simple file structure and fast setup.
+
+### The Code
+Anything important to our Flask app can be found in the `m320_flask` folder. Here you can see a file called `app.py`. This file basically holds all of the Python code for our Flask app. Here, we pair our server to MongoDB collection of JSON files, specify our app's routes, and make queries to MongoDB to facilitate the functionality of our routes. We have detailed comments for each section of this file, including comments that specify the purpose for each route. The routes important to the user will be
+* `/all` returns all the documents if no parameters are entered. This allows the user to browse the stored systems, with pagination.
+* `/tenants` allows the user to search for systems by tenant. This supports both regex and strict searching, meaning that you can search for tenants that contain a certain string, or tenants that exactly match that certain string.
+* `/serial` allows the user to search for systems by serial number. This supports strict searching, meaning that with input of "100", systems with serial numbers beginning with "100" will be returned, but not all systems containing "100".
+* `/date` allows the user to sort systems by their "date" field.
+* `/search` allows the user to search the systems by entering any string that may be a value for one of the system's fields. This is a strict search, meaning that the search will not return matches that contain the text entered by the user, but rather matches that have strings/words that exactly match the string entered by the user. Example: input="mad", output will include "Mad Dog" and "Dog Mad" but NOT "mad1" or "Madeline".
+
+In addition to this main `m320_flask/app.py` file you will also see some files that are used by AWS in order to deal with the hosting side of things. We have a folder named `virt` which houses the virtual environment, `.ebignore` which directs Elastic Beanstalk to ignore the virtual environment, and we have `requirements.txt` which instructs Elastic Beanstalk on the dependencies that Flask will require to run properly. 
+
+## MongoDB
+MongoDB has been our choice for the database due to its amazing compatibility with JSON file data. It's a document-oriented NoSQL database that includes query functions that make it easy to get information from JSON files, which is basically our overall goal! MongoDB is also scalable for better performance on larger scales, able to handle all of HPE's data. It's also schema-less, allowing for flexibility in the format of the JSON data to be dealt with.
+
+## AWS
+We are utilizing AWS in order to host Flask and MongoDB. Flask is currently being hosted on Elastic Beanstalk and MongoDB has been hosted and secured on an EC2 instance. 
