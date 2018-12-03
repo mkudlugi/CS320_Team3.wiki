@@ -9,6 +9,13 @@ Each of these frameworks has a section below, and a brief deep dive into the spe
 ## React
 We are using React in order to leverage its power for our frontend development. React components allow for an organized file structure and advanced frontend functionality that is easily imported. React also has helpful functions for integration with the backend.
 
+### The Code
+At this point it is important to note that we are using Axios as an HTTP client, in order to make calls and communicate between our hosted frameworks.
+
+Diving into our React components in `front_end/src/Components`,
+* `Basic_Comp` is simply a skeleton component that has been setup and used by our team to help members that are less familiar with React/JavaScript in the task of creating components.
+* 
+
 ## Flask
 We are using Flask to be our Python-powered server for our project. We switched from Django to Flask because of its simple file structure and fast setup.
 
