@@ -19,7 +19,7 @@ Our Test Plans/Results/Documentation can be found in our team's Google Drive fol
 
 ## Bug Tracking
 ### Current Issues
-* Select All/Download Selected - In Development
+* Select All/Download Selected on Frontend- In Development
 * Graceful data update using script to load in more data to Mongo. Needs to be checked that this data would be accessible to the live app through a reload of the page.
 * Showing more info through a hyperlink attached to serial number - In Development. Plan: Link to a viewable version of the file, since developers will know what they're looking at.
 
