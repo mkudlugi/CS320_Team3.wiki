@@ -10,11 +10,12 @@ Each of these frameworks has a section below, and a brief deep dive into the spe
 We are using React in order to leverage its power for our frontend development. React components allow for an organized file structure and advanced frontend functionality that is easily imported. React also has helpful functions for integration with the backend.
 
 ### The Code
-At this point it is important to note that we are using Axios as an HTTP client, in order to make calls and communicate between our hosted frameworks.
+At this point it is important to note that we are using Axios as an HTTP client in order to make requests to our Flask server, hosted on AWS.
 
 Diving into our React components in `front_end/src/Components`,
 * `Basic_Comp` is simply a skeleton component that has been setup and used by our team to help members that are less familiar with React/JavaScript in the task of creating components.
-* 
+* `SearchBar` is the component we are using to create the search bar at the top of our main page. From here you will be able to select criteria to search by, use a text field to enter what you're searching for, a 'Select All' button to select all the systems, and a 'Download Selected' button to download the set of files that are selected.
+* `mainPage` is the component we are using to display the main aspect of our app. This page is responsible for displaying our table of systems, specifying the fields of the systems we want in the table, and dealing with the pagination of our systems to make it more approachable for both the user and the performance.
 
 ## Flask
 We are using Flask to be our Python-powered server for our project. We switched from Django to Flask because of its simple file structure and fast setup.
