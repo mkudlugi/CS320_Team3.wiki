@@ -25,5 +25,7 @@ In addition to this main `m320_flask/app.py` file you will also see some files t
 ## MongoDB
 MongoDB has been our choice for the database due to its amazing compatibility with JSON file data. It's a document-oriented NoSQL database that includes query functions that make it easy to get information from JSON files, which is basically our overall goal! MongoDB is also scalable for better performance on larger scales, able to handle all of HPE's data. It's also schema-less, allowing for flexibility in the format of the JSON data to be dealt with.
 
+We have developed a Python script that populates our database with the JSON data that we have, titled `insertJson`. It can be used to further populate the database with future data dumps. Our collection of JSON call-home files is titled `handler`. Our database is currently being hosted on a secured EC2 instance.
+
 ## AWS
 We are utilizing AWS in order to host Flask and MongoDB. Flask is currently being hosted on Elastic Beanstalk and MongoDB has been hosted and secured on an EC2 instance. 
