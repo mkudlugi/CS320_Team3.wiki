@@ -14,7 +14,9 @@ When searching, the user must take note that most searches only support strict s
 
 ### Examples
 When searching by tenant, the user MAY enter "h" to return systems with the tenant "hpe", or simply "hpe".
+
 When searching by serial number, the user MAY enter "100" to return systems with serial numbers that begin with "100" but MAY NOT enter "100" to return systems with serial numbers that simply contain "100".
+
 When searching all, the user MAY NOT enter "mad" to return systems with fields like "mad1" or "Madeline" but MAY enter "mad" to return systems with fields like "Mad Dog" or "Dog Mad".
 
 ## File Download
