@@ -13,6 +13,8 @@ File_MasterXP is built for developers at Hewlett-Packard Enterprise in order to 
 * browse a list of systems with basic information on each one
 * search for files that fit criteria inputted by the user
 * download raw files to see the nitty-gritty
+* quickly understand which systems have low capacity
+* view details of the raw call-home file within our interface
 
 ## Testing
 Our Test Plans/Results/Documentation can be found in our team's Google Drive folder.
