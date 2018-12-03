@@ -1,7 +1,10 @@
 # Our Frameworks
 Frontend: React
+
 Backend Server: Flask
+
 Database: MongoDB
+
 Hosting Service: AWS
 
 Each of these frameworks has a section below, and a brief deep dive into the specifics of our code.
