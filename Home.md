@@ -4,9 +4,9 @@
 For developers who need quick and easy access to call-home files,  File_MasterXP is a file browser that allows developers to query for and download particular files of interest through a simple interface.
 
 ## Meet The Team
-Manager: Nick Rose
+**Manager:** Nick Rose
 
-Members: Nischal Mehul Dave, Nicholas Georgian, Zhixiang Huo, Mukul Kudlugi, Chengzhe Li, Sahil Mishra, Katrina Muratov, Sidharth Reji Kumar, Nicholas Staples, Alexander Tang
+**Members:** Nischal Mehul Dave, Nicholas Georgian, Zhixiang Huo, Mukul Kudlugi, Chengzhe Li, Sahil Mishra, Katrina Muratov, Sidharth Reji Kumar, Nicholas Staples, Alexander Tang
 
 ## Summary of Product
 File_MasterXP is built for developers at Hewlett-Packard Enterprise in order to access call-home files so that they can further assist customers that encounter certain problems. This product is aimed to make the lives of these support experts easier by providing an interface to browse these systems rather than manually retrieving them for each case. These files are also periodically updated with new data dumps. Users will be able to:
