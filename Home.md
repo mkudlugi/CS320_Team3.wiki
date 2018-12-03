@@ -16,6 +16,7 @@ File_MasterXP is built for developers at Hewlett-Packard Enterprise in order to 
 
 ## Testing
 Our Test Plans/Results/Documentation can be found in our team's Google Drive folder.
+Anyone at UMass can click this link and view the document: <https://docs.google.com/document/d/18kuF5tvcdItaAaE59sLl7mjlIzONf3Bp6IW4Nd4TmLk/edit?usp=sharing>
 
 ## Bug Tracking
 ### Current Issues
