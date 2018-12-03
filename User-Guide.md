@@ -1,6 +1,6 @@
 Welcome to File_MasterXP!
 
-Here, you will find user-friendly information that deals with the specifics of how our product works and what exactly the functionality allows for.
+Here, you will find user-friendly information that deals with the specifics of how to use our product and what exactly the functionality allows for.
 
 ## System Browse
 When no search parameters are entered, you can freely browse the stored systems and their information, page by page. Our table will display their serial number, date, tenants, and a conditional alert for low capacity systems. You may also select one or many systems and download the raw call-home file.
