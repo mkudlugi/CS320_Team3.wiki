@@ -15,6 +15,8 @@ We are using React in order to leverage its power for our frontend development. 
 ### The Code
 At this point it is important to note that we are using Axios as an HTTP client in order to make requests to our Flask server.
 
+'front_end/src/App.js' is the powerhouse that drives the entire application. It manages and connects the different components together to create one coherent application. It uses react-router to display components at different URLs as well as importing a major CSS file that makes the site look pretty.
+
 Diving into our React components in `front_end/src/Components`,
 * `Basic_Comp` is simply a skeleton component that has been setup and used by our team to help members that are less familiar with React/JavaScript in the task of creating components.
 * `SearchBar` is the component we are using to create the search bar at the top of our main page. From here you will be able to select criteria to search by, use a text field to enter what you're searching for, a 'Select All' button to select all the systems, and a 'Download Selected' button to download the set of files that are selected.
