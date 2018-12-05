@@ -6,7 +6,7 @@ Here, you will find user-friendly information that deals with the specifics of h
 These instructions will be given under the assumption Flask and MongoDB are both live on AWS.
 
 1. Install Node.js and npm
-2. After cloning our repo, go to the `front_end` directory and run `npm install` and then `npm start`.
+2. After cloning our repo, go to the `front_end` directory and run `npm install` and then `npm start`. This should start the app on localhost:3000.
 3. 
 
 # Features
