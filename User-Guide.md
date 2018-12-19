@@ -29,4 +29,4 @@ When searching by serial number, the user MAY enter "100" to return systems with
 When searching all, the user MAY NOT enter "mad" to return systems with fields like "mad1" or "Madeline" but MAY enter "mad" to return systems with fields like "Mad Dog" or "Dog Mad".
 
 ## File Download
-When browsing the list of systems, you might notice that each entry can be selected and downloaded. Clicking the download button on an entry will begin the download of the raw call-home file for further use/viewing. You may also select multiple systems and download the selected files.
+When browsing the list of systems, you might notice that each entry can be selected and downloaded. Clicking the download button on an entry will begin the download of the raw call-home file for further use/viewing.
