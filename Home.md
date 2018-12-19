@@ -22,7 +22,6 @@ Anyone at UMass can click this link and view the document: <https://docs.google.
 
 ## Bug Tracking
 ### Current Issues
-* Select All/Download Selected on Frontend- Nonfunctional, In Development
 * Graceful data update using script to load in more data to Mongo. Needs to be checked that this data would be accessible to the live app through a reload of the page.
 
 ### Resolved Issues
