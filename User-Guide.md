@@ -12,7 +12,7 @@ Here, you will find user-friendly information that deals with the specifics of h
 
 # Features
 ## System Browse
-When no search parameters are entered, you can freely browse the stored systems and their information, page by page. Our table will display their serial number, date, company name, capacity (with highlighted entries for low capacity systems). You may also select one or many systems and download the raw call-home file.
+When no search parameters are entered, you can freely browse the stored systems and their information, page by page. Our table will display their serial number, date, company name, and capacity (with highlighted entries for low capacity systems). You may also select one or many systems and download the raw call-home file.
 
 You will notice a plus button for each system, under a field called "Show More", which when clicked will bring you to a page where you can view the contents of the call-home file, for fast and easy access to the data fields of this system without the need to download the file.
 
