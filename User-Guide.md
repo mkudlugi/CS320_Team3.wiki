@@ -3,11 +3,11 @@ Welcome to File_MasterXP!
 Here, you will find user-friendly information that deals with the specifics of how to use our product and what exactly the functionality allows for.
 
 # Set Up and Go
-These instructions will be given under the assumption Flask and MongoDB are both live on AWS.
 
 1. Install Node.js and npm, Flask, and MongoDB.
 2. Start your Mongo server and use our script to load the JSON data in.
-3. Go to `m320_flask` and run the `app.py` file to start the Flask server.
+3. Go to `m320_flask` and use Python to run the `app.py` file to start the Flask server.
+* If you want Flask to point to your local Mongo client instead of our hosted Mongo database, change the variable `client` located on the first lines of our file after imports.
 4. Go to the `front_end` directory and run `npm install` and then `npm start`. This should start the app on localhost:3000.
 
 # Features
