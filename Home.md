@@ -22,10 +22,10 @@ Anyone at UMass can click this link and view the document: <https://docs.google.
 
 ## Bug Tracking
 ### Current Issues
-* Graceful data update using script to load in more data to Mongo. Needs to be checked that this data would be accessible to the live app through a reload of the page. Need to move script into codebase from old Django-based code.
-* Search pagination - when next page clicked, search results wiped
 
 ### Resolved Issues
+* search pagination - resolved
+* graceful data update - resolved
 * select all/download selected - Resolved
 * Pagination Issue on Frontend - Resolved
 * CORS Issue - Resolved
